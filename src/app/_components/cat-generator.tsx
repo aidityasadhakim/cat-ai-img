@@ -74,6 +74,11 @@ export function CatGenerator() {
             <li>&quot;Sleeping cat in blur style&quot;</li>
             <li>&quot;Happy cat saying hello&quot;</li>
             <li>&quot;Angry cat saying Turu DEK in yellow text&quot;</li>
+            <li>&quot;Grumpy tabby kitten by the window&quot;</li>
+            <li>&quot;Cat photo in negative filter style&quot;</li>
+            <li>&quot;Fluffy cat saying Meow in big red text&quot;</li>
+            <li>&quot;Siamese cat with a warm orange tint&quot;</li>
+            <li>&quot;Playful kitten saying Good Morning in green text&quot;</li>
           </ul>
         </div>
         <div>
